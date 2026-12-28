@@ -5,7 +5,6 @@ I'm a data engineer. I build data pipelines and the SQL and dashboards that sit 
 **Data:** Python, Dagster, Delta Lake on S3, PostgreSQL  
 **Web:** Django, htmx, Alpine.js  
 **Infrastructure:** Docker, Nginx, GitHub Actions, Prometheus, Grafana  
-**Learning now:** dbt
 
 ### Projects
 
