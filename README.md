@@ -1,10 +1,8 @@
 ## Hi, I'm Pheobe
 
-**Data Engineer: Python, SQL, Dagster, Delta Lake, AWS**
+I'm a software engineer specialising in data, skilled in Python, SQL, Dagster, Delta Lake and AWS. I have experience in building data pipelines and dashboards end to end, web apps with React and Next.js, and Android apps with Kotlin. I've also worked on RAG pipelines and AI agents in team projects.
 
-I build and maintain **20+ production pipelines** for **7 client organizations**, from ingestion through to dashboards. Recently I backfilled two years of reporting data, more than **7 million records**. I've also built RAG pipelines and AI agents in team projects.
-
-Most of my work is in private repositories, so the projects below are only part of it.
+I work directly with clients to turn their requirements into working data solutions. I like the reasoning side of engineering: why a system is slow or failing, and which fix is worth the trade-off.
 
 ### Projects
 
@@ -18,12 +16,12 @@ Most of my work is in private repositories, so the projects below are only part 
 
 | Area | Tools |
 |---|---|
-| Languages | Python, SQL, JavaScript, TypeScript |
+| Languages | Python, SQL, JavaScript, TypeScript, Kotlin |
 | Data engineering | Dagster, Delta Lake, pandas, ETL/ELT, data modelling, data validation, backfills |
 | Databases | PostgreSQL, pgvector, DuckDB, DynamoDB, MySQL |
 | Cloud and DevOps | AWS (Lambda, RDS, S3, CloudWatch), Kubernetes (EKS), Google Cloud, Docker, GitHub Actions, Nginx |
 | Monitoring | Sentry, Prometheus, Grafana |
-| Backend and web | Django, REST APIs, WebSockets, HTMX, Alpine.js, ECharts |
+| Backend and web | Django, REST APIs, WebSockets, React, Next.js, HTMX, Alpine.js, ECharts |
 | AI and ML | RAG, Google ADK, embeddings, vector search, XGBoost, LSTM |
 
 ### Contact
